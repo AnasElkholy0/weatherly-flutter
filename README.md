@@ -29,4 +29,3 @@ To select a device first, run `flutter devices`, then `flutter run -d <device-id
 - `lib/screens/weather_screen.dart` presents the responsive UI, loading/error states, refresh, and city selector.
 
 Changing the selected city updates `weatherProvider` through `ref.watch`; refresh and retry invalidate that provider so the API request runs again. All asynchronous weather state is managed by Riverpod.
-
